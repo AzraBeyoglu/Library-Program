@@ -1,0 +1,208 @@
+﻿<Window x:Class="çalışma.winKitapEkle"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:çalışma"
+        mc:Ignorable="d"
+        Title="winKitapEkle" Height="400" Width="900" AllowsTransparency="True"
+        WindowStyle="None" Background="{x:Null}" WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid>
+        <Canvas Margin="-115,0,10,0">
+
+            <Image Source="/ımages/icon/kitapekle.png" Height="65" Canvas.Left="224" Canvas.Top="29" Width="65" 
+                   Panel.ZIndex="3" x:Name="btn_KitapEkle" MouseDown="btn_KitapEkle_MouseDown" />
+
+            <Label Content="KİTAP EKLEME PENCERESİ" Canvas.Left="315" Canvas.Top="51" Height="33" Panel.ZIndex="3" 
+                   Foreground="White" 
+                   FontWeight="Bold" 
+                   HorizontalContentAlignment="Left" 
+                   VerticalContentAlignment="Center" Style="{DynamicResource Label_yanipson}"/>
+
+            <Rectangle Height="33" Width="662" Canvas.Left="240" Canvas.Top="51" Panel.ZIndex="1" Fill="#FF134187"/>
+
+            <Ellipse Height="111" Width="108" Canvas.Left="202" Canvas.Top="10" Panel.ZIndex="2" StrokeThickness="4" RenderTransformOrigin="0.5,0.5" Style="{DynamicResource don_dunya}">
+                <Ellipse.RenderTransform>
+
+                    <RotateTransform/>
+
+                </Ellipse.RenderTransform>
+
+                <Ellipse.Fill>
+                    <RadialGradientBrush>
+                        <GradientStop Color="#FF134187" Offset="0.963"/>
+                        <GradientStop Color="White" Offset="0.983"/>
+                        <GradientStop Color="#FFF1F2F3" Offset="0.937"/>
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+
+                <Ellipse.Stroke>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FF134187" Offset="0.185"/>
+                        <GradientStop Color="White" Offset="1"/>
+                        <GradientStop Color="#FF43689F" Offset="0.819"/>
+                        <GradientStop Color="White" Offset="0"/>
+                    </LinearGradientBrush>
+                </Ellipse.Stroke>
+
+            </Ellipse>
+
+            <Border Height="345" Width="662" Canvas.Left="240" Canvas.Top="51" Background="#FFE0E0E0" 
+                    CornerRadius="0,0,50,50">
+                <Border.Effect>
+                    <DropShadowEffect Opacity="0.35" Direction="275"/>
+                </Border.Effect>
+            </Border>
+
+            <!--textbox ve labeller-->
+            <Label Content="BARKOD" Canvas.Left="271" Canvas.Top="125" Background="#FF134187" Foreground="White" Width="90" />
+            <TextBox Width="131" Canvas.Left="366" Canvas.Top="125" Height="26" Style="{DynamicResource MoseOverImageChange_Textbox}" x:Name="txt_Barkod"/>
+
+            <DockPanel Canvas.Left="271" Canvas.Top="155">
+                <Label Content="KİTAP ADI"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" BorderBrush="#FF134187" />
+                <TextBox Width="131" Margin="5,0,0,0" Height="26" Style="{DynamicResource MoseOverImageChange_Textbox}" x:Name="txt_KitapAdi" />
+            </DockPanel>
+
+            <DockPanel Canvas.Left="271" Canvas.Top="185">
+                <Label Content="YAZARI"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <ComboBox Canvas.Left="366" Margin="5,0,0,0" Canvas.Top="156"  Width="131" Style="{DynamicResource ComboBoxFlatStyle}" x:Name="cmb_KitapYazari">
+                    <ComboBoxItem Name="cbi13">Yaşar Kemal</ComboBoxItem>
+                    <ComboBoxItem Name="cbi23">Maral Atmaca</ComboBoxItem>
+                    <ComboBoxItem Name="cbi33">Rebecca Yarros</ComboBoxItem>
+                    <ComboBoxItem Name="cbi34">Peyami Safa</ComboBoxItem>
+                    <ComboBoxItem Name="cbi35">Fyodor Dostoyevski</ComboBoxItem>
+                    <ComboBoxItem Name="cbi36">Stefan Zweig</ComboBoxItem>
+                    <ComboBoxItem Name="cbi37">Matt Haig</ComboBoxItem>
+                    <ComboBoxItem Name="cbi38">Victor Hugo</ComboBoxItem>
+                    <ComboBoxItem Name="cbi39">Sabahattin Ali</ComboBoxItem>
+                    <ComboBoxItem Name="cbi40">Ders</ComboBoxItem>
+                </ComboBox>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="271" Canvas.Top="215">
+                <Label Content="YAYIN EVİ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <ComboBox Canvas.Left="366" Margin="5,0,0,0" Canvas.Top="156"  Width="131" Style="{DynamicResource ComboBoxFlatStyle}" x:Name="cmb_YayınEviAdi">
+                    <ComboBoxItem Name="cbi43">Ephesus</ComboBoxItem>
+                    <ComboBoxItem Name="cbi53">İndigo</ComboBoxItem>
+                    <ComboBoxItem Name="cbi63">Olimpos</ComboBoxItem>
+                    <ComboBoxItem Name="cbi15">Domingo</ComboBoxItem>
+                    <ComboBoxItem Name="cbi17">Pegasus</ComboBoxItem>
+                    <ComboBoxItem Name="cbi16">Epsilon</ComboBoxItem>
+                    <ComboBoxItem Name="cbi18">Ren</ComboBoxItem>
+                    <ComboBoxItem Name="cbi19">YapıKredi</ComboBoxItem>
+                </ComboBox>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="271" Canvas.Top="245">
+                <Label Content="BASKI YERİ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <ComboBox Canvas.Left="366" Margin="5,0,0,0" Canvas.Top="156"  Width="131" Style="{DynamicResource ComboBoxFlatStyle}" x:Name="cmb_BaskiYeri">
+                    <ComboBoxItem Name="cbi73">Bursa</ComboBoxItem>
+                    <ComboBoxItem Name="cbi83">İstanbul</ComboBoxItem>
+                    <ComboBoxItem Name="cbi93">Antalya</ComboBoxItem>
+                    <ComboBoxItem Name="cbi12">İzmir</ComboBoxItem>
+                    <ComboBoxItem Name="cbi14">Balıkesir</ComboBoxItem>
+                    
+                </ComboBox>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="271" Canvas.Top="275">
+                <Label Content="BASKI TARİHİ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <DatePicker Margin="5 0 0 0" Width="131" BorderThickness="0,0,0,1" Foreground="#FF134187" BorderBrush="#FF134187" Background="White" x:Name="dp_BaskiTarihi"/>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="271" Canvas.Top="305">
+                <Label Content="BASKI SAYISI"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" BorderBrush="#FF134187" />
+                <TextBox Width="131" Margin="5,0,0,0" Height="26" Style="{DynamicResource MoseOverImageChange_Textbox}" x:Name="txt_BaskiSayisi" PreviewTextInput="txt_BaskiSayisi_PreviewTextInput"/>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="510" Canvas.Top="125">
+                <Label Content="KİTAP TÜRÜ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <ComboBox Canvas.Left="366" Margin="5,0,0,0" Canvas.Top="156"  Width="131" Style="{DynamicResource ComboBoxFlatStyle}" x:Name="cmb_KitapTuru" >
+                    <ComboBoxItem Name="cbi5">Şiir</ComboBoxItem>
+                    <ComboBoxItem Name="cbi">Roman</ComboBoxItem>
+                    <ComboBoxItem Name="cbi2">Hikaye</ComboBoxItem>
+                    <ComboBoxItem Name="cbi6">Çocuk</ComboBoxItem>
+                    <ComboBoxItem Name="cbi7">Ders</ComboBoxItem>
+                </ComboBox>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="510" Canvas.Top="155">
+                <Label Content="SAYFA SAYISI"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" BorderBrush="#FF134187" />
+                <TextBox Width="131" Margin="5,0,0,0" Height="26" Style="{DynamicResource MoseOverImageChange_Textbox}" x:Name="txt_SayfaSayisi" PreviewTextInput="txt_SayfaSayisi_PreviewTextInput" />
+            </DockPanel>
+
+            <DockPanel Canvas.Left="510" Canvas.Top="185">
+                <Label Content="TEMİN TÜRÜ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <ComboBox Canvas.Left="366" Margin="5,0,0,0" Canvas.Top="156"  Width="131" Style="{DynamicResource ComboBoxFlatStyle}" x:Name="cmb_TeminTuru">
+                    <ComboBoxItem Name="cbi8">Online</ComboBoxItem>
+                    <ComboBoxItem Name="cbi9">Elden</ComboBoxItem>
+                </ComboBox>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="510" Canvas.Top="215">
+                <Label Content="TEMİN TARİHİ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <DatePicker Margin="5 0 0 0" Width="131" BorderThickness="0,0,0,1" Foreground="#FF134187" BorderBrush="#FF134187" Background="White" x:Name="dp_TeminTarihi"/>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="510" Canvas.Top="245">
+                <Label Content="DİLİ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" />
+                <ComboBox Canvas.Left="366" Margin="5,0,0,0" Canvas.Top="156"  Width="131" Style="{DynamicResource ComboBoxFlatStyle}" x:Name="cmb_Dili">
+                    <ComboBoxItem Name="cbi24">Türkçe</ComboBoxItem>
+                    <ComboBoxItem Name="cbi25">İngilizce</ComboBoxItem>
+                    <ComboBoxItem Name="cbi26">Fransızca</ComboBoxItem>
+                    <ComboBoxItem Name="cbi27">Almanca</ComboBoxItem>
+                </ComboBox>
+            </DockPanel>
+
+            <DockPanel Canvas.Left="510" Canvas.Top="275">
+                <Label Content="KONUSU"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" BorderBrush="#FF134187" />
+                <TextBox Width="131" Margin="5,0,0,0" Height="70" Style="{DynamicResource MoseOverImageChange_Textbox}" TextWrapping="Wrap" x:Name="txt_Konusu"/>
+            </DockPanel>
+
+            <!--Resim-->
+            <Image Source="/ımages/icon/resimkitap.png" Canvas.Left="744" Canvas.Top="110" Height="190" Width="155" x:Name="img_KitapResmi" />
+            <Ellipse Height="17" Width="140" Canvas.Left="751" Canvas.Top="289">
+                <Ellipse.Effect>
+                    <BlurEffect Radius="7"/>
+                </Ellipse.Effect>
+                <Ellipse.Fill>
+                    <RadialGradientBrush>
+                        <GradientStop Color="Black"/>
+                        <GradientStop Color="Transparent" Offset="1"/>
+                        <GradientStop Color="#4C717171" Offset="0.667"/>
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+
+            <DockPanel Canvas.Left="510" Canvas.Top="355">
+                <Label Content="STOK ADEDİ"  Background="#FF134187" Foreground="White" Width="90" HorizontalAlignment="Center" VerticalAlignment="Top" BorderBrush="#FF134187" />
+                <TextBox Width="131" Margin="5,0,0,0" Height="26" Style="{DynamicResource MoseOverImageChange_Textbox}" x:Name="txt_StokAdedi" PreviewTextInput="txt_StokAdedi_PreviewTextInput"/>
+            </DockPanel>
+
+            <Label Content="Demirbaş No :" Canvas.Left="764" Canvas.Top="324" Foreground="#FF818181" FontSize="10.667"  />
+            <TextBox Width="100" Height="25" Canvas.Left="764" Canvas.Top="356" IsEnabled="False" Style="{DynamicResource MoseOverImageChange_Textbox}"/>
+
+            <!--Butonlar-->
+            <Button Height="46" Width="50" Canvas.Left="850" Canvas.Top="255" Style="{DynamicResource DaireButon}" x:Name="btn_ResimEkle" Click="btn_ResimEkle_Click"/>
+            <Button Height="68" Width="68" Canvas.Left="789" Canvas.Top="29" Panel.ZIndex="5" Style="{DynamicResource DaireButtoniptal}" x:Name="btn_KitapEleKapat" Click="btn_KitapEleKapat_Click"/>
+            <Button Height="68" Width="68" Canvas.Left="855" Canvas.Top="29" Panel.ZIndex="5" Style="{DynamicResource DaireButtonbilgi}" x:Name="btn_KitapEleBilgi" Click="btn_KitapEleBilgi_Click"/>
+
+            <Grid Height="206" Width="296" Canvas.Left="875" Canvas.Top="68" >
+
+                <Popup Placement="Center" x:Name="popup_Bilgi" Margin="10,10,0,-10" AllowsTransparency="True" PopupAnimation="Slide">
+                    <Border Background="#FF0C4680" Height="154" Width="201" CornerRadius="0,20,50,30">
+                        <StackPanel Margin="10,10,-23,0">
+                            <TextBlock Text="BİLGİLENDİRME" Foreground="White" FontWeight="Bold"/>
+                            <TextBlock Text="&#10;Stok adedi girdiğinizde&#10;girilen sayı kadar kitap eklenecektir&#10;ve her kitaba otomatik&#10;demirbaş numarası verilecektir."
+                                       Foreground="White"/>
+                        </StackPanel>
+
+                    </Border>
+                </Popup>
+
+            </Grid>
+
+
+        </Canvas>
+    </Grid>
+</Window>

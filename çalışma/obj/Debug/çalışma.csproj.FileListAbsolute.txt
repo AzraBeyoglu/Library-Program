@@ -1,0 +1,112 @@
+C:\Users\User\Desktop\çalışma\çalışma\bin\Debug\çalışma.exe.config
+C:\Users\User\Desktop\çalışma\çalışma\bin\Debug\çalışma.exe
+C:\Users\User\Desktop\çalışma\çalışma\bin\Debug\çalışma.pdb
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\App.g.cs
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma_MarkupCompile.cache
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma_MarkupCompile.lref
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma.g.resources
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma.Properties.Resources.resources
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma.csproj.GenerateResource.cache
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma.exe
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\çalışma.pdb
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\App.baml
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\UKontraller\ucKitapListesi.g.cs
+C:\Users\User\Desktop\çalışma\çalışma\obj\Debug\UKontraller\ucKitapListesi.baml
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\bin\Debug\çalışma.exe.config
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\bin\Debug\çalışma.exe
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\bin\Debug\çalışma.pdb
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\UKontraller\ucKitapListesi.g.cs
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\App.g.cs
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma_MarkupCompile.cache
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma_MarkupCompile.lref
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\App.baml
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\UKontraller\ucKitapListesi.baml
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma.g.resources
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma.Properties.Resources.resources
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma.csproj.GenerateResource.cache
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma.exe
+C:\Users\User\Desktop\çalışma - Kopya\çalışma\obj\Debug\çalışma.pdb
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\çalışma.exe.config
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\çalışma.exe
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\çalışma.pdb
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\UKontraller\ucKitapListesi.g.cs
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\App.g.cs
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma_MarkupCompile.cache
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma_MarkupCompile.lref
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\App.baml
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\UKontraller\ucKitapListesi.baml
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.g.resources
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.Properties.Resources.resources
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.GenerateResource.cache
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.exe
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.pdb
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\EntityFramework.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\EntityFramework.xml
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.xml
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.CopyComplete
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\winKitapEkle.g.cs
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\winKitapEkle.baml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\MainWindow.g.cs
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\UKontraller\ucKitapListesi.g.cs
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\winKitapEkle.g.cs
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\App.g.cs
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma_MarkupCompile.cache
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma_MarkupCompile.lref
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.exe
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.pdb
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\çalışma.exe.config
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\çalışma.exe
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\çalışma.pdb
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\EntityFramework.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\EntityFramework.SqlServer.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.EF6.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.Linq.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\EntityFramework.xml
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\EntityFramework.SqlServer.xml
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\System.Data.SQLite.xml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\App.baml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\MainWindow.baml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\UKontraller\ucKitapListesi.baml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\winKitapEkle.baml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.g.resources
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.Properties.Resources.resources
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.GenerateResource.cache
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.CoreCompileInputs.cache
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.CopyComplete
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\çalışma_Content.g.cs
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\music\popup.wav
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\BilgiEkrani.g.cs
+C:\Users\User\Desktop\kutuphane programı\çalışma\obj\Debug\BilgiEkrani.baml
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\nunit.framework.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\nunit.framework.legacy.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\nunit.framework.xml
+C:\Users\User\Desktop\kutuphane programı\çalışma\bin\Debug\nunit.framework.legacy.xml
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\music\popup.wav
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\nunit.framework.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\nunit.framework.legacy.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\nunit.framework.xml
+E:\PROJE\kutuphane programı\çalışma\bin\Debug\nunit.framework.legacy.xml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\BilgiEkrani.g.cs
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma_Content.g.cs
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\BilgiEkrani.baml
+E:\PROJE\kutuphane programı\çalışma\obj\Debug\çalışma.csproj.AssemblyReference.cache
